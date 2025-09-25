@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Préstamos Hipotecarios - Banco del Futuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">BF</span><span class="logo-text">Banco del Futuro</span></a>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container">
+    <h2>Préstamos Hipotecarios</h2>
+    <p>Nuestros Préstamos Hipotecarios te permiten adquirir la vivienda de tus sueños con tasas competitivas y plazos flexibles.</p>
+
+    <div class="cards-grid">
+      <article class="card">
+        <h4>Características</h4>
+        <ul>
+          <li>Tasas de interés competitivas y claras.</li>
+          <li>Plazos desde 5 hasta 30 años.</li>
+          <li>Opciones de pagos adaptables a tu presupuesto.</li>
+          <li>Asesoría personalizada durante todo el proceso.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h4>Cómo aplicar</h4>
+        <p>Acércate a nuestras sucursales o completa la solicitud en línea para iniciar tu proceso de préstamo hipotecario.</p>
+      </article>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Banco del Futuro</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

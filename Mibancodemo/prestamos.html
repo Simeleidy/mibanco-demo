@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Préstamos - Banco del Futuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">BF</span><span class="logo-text">Banco del Futuro</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Préstamos para Personas</h2>
+    <p>Opciones flexibles para cumplir tus sueños y necesidades:</p>
+
+    <div class="cards-grid">
+      <article class="card">
+        <h4>Préstamo Personal</h4>
+        <p>Financia tus proyectos con tasas competitivas.</p>
+      </article>
+      <article class="card">
+        <h4>Préstamo Vehicular</h4>
+        <p>Compra tu vehículo con facilidades de pago.</p>
+      </article>
+      <article class="card">
+        <h4>Préstamo Hipotecario</h4>
+        <p>Adquiere tu vivienda con plazos cómodos.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Banco del Futuro</div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banco del Futuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Banco del Futuro">
+        <img src="img/logo.png" alt="Logo Banco del Futuro" class="logo-img">
+      </a>
+
+      <!-- Checkbox hack para menú móvil -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span></span></label>
+
+      <!-- Menú de navegación -->
+      <nav class="main-nav" aria-label="Menú principal">
+        <ul class="nav-list">
+          <li class="nav-item has-sub">
+            <a href="#">Personas</a>
+            <ul class="submenu">
+              <li><a href="cuentas-personas.html">Cuentas</a></li>
+              <li><a href="prestamos-personas.html">Préstamos</a></li>
+              <li><a href="tarjeta-futuro.html">Tarjetas</a></li>
+            </ul>
+          </li>
+          <li class="nav-item has-sub">
+            <a href="#">Empresas</a>
+            <ul class="submenu">
+              <li><a href="cuentas-empresas.html">Cuentas</a></li>
+              <li><a href="prestamos-empresas.html">Préstamos</a></li>
+              <li><a href="tarjetas-empresas.html">Tarjetas</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="#about">Acerca de Nosotros</a></li>
+          <li class="nav-item"><a href="#contact">Contáctenos</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="registro.html" class="btn btn-outline">Abrir cuenta</a>
+        <a href="login.html" class="btn btn-primary">Iniciar sesión</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <!-- HERO / CAROUSEL -->
+    <section class="hero">
+      <div class="container">
+        <div class="carousel" aria-roledescription="carousel">
+          <div class="slides">
+            <div class="slide">
+              <div class="slide-inner">
+                <h2>Cuenta Ahorro Plus</h2>
+                <p>Rendimiento preferencial y sin comisiones por mantenimiento.</p>
+                <a class="btn btn-secondary" href="cuentas-personas.html">Conocer más</a>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-inner">
+                <h2>Tarjeta Futuro</h2>
+                <p>Beneficios exclusivos, puntos y protección en compras.</p>
+                <a class="btn btn-secondary" href="tarjeta-futuro.html">Solicitar</a>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-inner">
+                <h2>Préstamos Hipotecarios</h2>
+                <p>Tasas competitivas y plazos flexibles para tu vivienda.</p>
+                <a class="btn btn-secondary" href="prestamo-hipotecario.html">Calcular</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="products container">
+      <h3 class="section-title">Nuestros productos</h3>
+      <div class="cards-grid">
+        <article class="card">
+          <h4>Cuentas de Ahorro</h4>
+          <p>Cuentas diseñadas para hacer crecer tus ahorros con seguridad.</p>
+          <a class="card-link" href="cuentas-personas.html">Ver detalles →</a>
+        </article>
+
+        <article class="card">
+          <h4>Tarjetas de Crédito</h4>
+          <p>Opciones de crédito para cada estilo de vida y negocio.</p>
+          <a class="card-link" href="tarjeta-futuro.html">Ver tarjetas →</a>
+        </article>
+
+        <article class="card">
+          <h4>Préstamos Hipotecarios</h4>
+          <p>Planes a largo plazo para comprar la casa de tus sueños.</p>
+          <a class="card-link" href="prestamo-hipotecario.html">Solicitar préstamo →</a>
+        </article>
+
+        <article class="card">
+          <h4>Banca Empresas</h4>
+          <p>Soluciones financieras para la gestión y crecimiento de tu empresa.</p>
+          <a class="card-link" href="cuentas-empresas.html">Servicios para empresas →</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT / CONTACT -->
+    <section id="about" class="about container">
+      <div class="about-grid">
+        <div>
+          <h3>Acerca de Banco del Futuro</h3>
+          <p>Banco del Futuro nace con la misión de ofrecer servicios financieros modernos, accesibles y seguros para personas y empresas. Priorizamos la transparencia, la innovación y la experiencia del cliente.</p>
+        </div>
+        <div class="contact-card" id="contact">
+          <h4>Contacto rápido</h4>
+          <p>Tel.: +1 (829) 624-9834<br>Email: info@bancodefuturo.com</p>
+          <p>Soporte 24/7: +1 (849) 460-8168</p>
+          <a class="btn btn-outline" href="#">Sucursales</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h4>Enlaces rápidos</h4>
+        <ul>
+          <li><a href="#">Ayuda</a></li>
+          <li><a href="#">Seguridad</a></li>
+          <li><a href="#">Términos y condiciones</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <p>Soporte 24/7: +1 (849) 460-8168</p>
+        <p>Email: soporte@bancodefuturo.com</p>
+      </div>
+
+      <div class="footer-col social">
+        <h4>Síguenos</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright">
+      <div class="container">&copy; <span id="year"></span> Banco del Futuro. Todos los derechos reservados.</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

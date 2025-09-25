@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarjeta Futuro - Banco del Futuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">BF</span><span class="logo-text">Banco del Futuro</span></a>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container">
+    <h2>Tarjeta Futuro</h2>
+    <p>La Tarjeta Futuro está diseñada para ofrecerte beneficios exclusivos, puntos por compras, seguridad y protección en todas tus transacciones.</p>
+
+    <div class="cards-grid">
+      <article class="card">
+        <h4>Beneficios</h4>
+        <ul>
+          <li>Acumulación de puntos por compras.</li>
+          <li>Protección contra fraudes y compras no autorizadas.</li>
+          <li>Descuentos en comercios aliados.</li>
+          <li>Opciones de crédito flexibles según tu perfil.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h4>Cómo solicitarla</h4>
+        <p>Puedes solicitar la Tarjeta Futuro directamente desde nuestra sucursal o a través de nuestro portal web.</p>
+      </article>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Banco del Futuro</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

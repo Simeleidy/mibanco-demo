@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Préstamos Empresas - Banco del Futuro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">BF</span><span class="logo-text">Banco del Futuro</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Préstamos para Empresas</h2>
+    <p>Impulsa el crecimiento de tu empresa con nuestras opciones:</p>
+
+    <div class="cards-grid">
+      <article class="card">
+        <h4>Préstamo Comercial</h4>
+        <p>Capital de trabajo para tus operaciones.</p>
+      </article>
+      <article class="card">
+        <h4>Préstamo de Expansión</h4>
+        <p>Financia nuevos proyectos y aperturas.</p>
+      </article>
+      <article class="card">
+        <h4>Préstamo de Inversión</h4>
+        <p>Adquiere maquinaria y tecnología moderna.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year"></span> Banco del Futuro</div>
+  </footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
